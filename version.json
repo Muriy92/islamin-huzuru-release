@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.7/app-debug-v1.7.apk",
-  "notlar": "Güncelleme kartı yenilendi: indirme bitince Kur ve Kapat düğmeleri çıkıyor, üstteki indirme bildirimi kendiliğinden kalkıyor."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.8/app-debug-v1.8.apk",
+  "notlar": "Kıble pusulası artık sesli yön gösteriyor: sağa dön, sola dön, kıbleyi buldun. Sesi kıble sayfasından kapatabilirsin."
 }
