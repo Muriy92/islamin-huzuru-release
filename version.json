@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.5/app-debug-v1.5.apk",
-  "notlar": "İndirme bitti sinyali Android 13+ sürümde alınmıyordu (yanlış izin bayrağı), bu yüzden kurulum ekranı açılmıyor, yüzde 100'de takılı kalıyordu. Düzeltildi."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.6/app-debug-v1.6.apk",
+  "notlar": "İndirme bitti sinyalini artık sistem yayınına güvenmeden, indirme durumunu doğrudan kontrol ederek alıyoruz."
 }
