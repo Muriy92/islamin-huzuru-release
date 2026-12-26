@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.1/app-debug.apk",
-  "notlar": "Bugün ekranı sadeleşti, güncelleme kontrolü eklendi."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.2/app-debug-v1.2.apk",
+  "notlar": "Kıble pusulası sadeleşti: tek ok, renk kodu, hizalanınca büyük uyarı + ses + titreşim."
 }
