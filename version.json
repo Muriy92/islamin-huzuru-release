@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.3/app-debug-v1.3.apk",
-  "notlar": "Pusula canlandırıldı (nabız, Kâbe ikonu, parlama), kıble sayfasında şehir arama eklendi, konum kartı üste alındı."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.4/app-debug-v1.4.apk",
+  "notlar": "Güncelleme bildirimi kurulum başlayınca kendini kapatıyor."
 }
