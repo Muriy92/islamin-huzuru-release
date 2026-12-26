@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.8/app-debug-v1.8.apk",
-  "notlar": "Kıble pusulası artık sesli yön gösteriyor: sağa dön, sola dön, kıbleyi buldun. Sesi kıble sayfasından kapatabilirsin."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.9/app-debug-v1.9.apk",
+  "notlar": "Pusula artık gidip gelmiyor. Zikirmatik: ses tuşuyla sayma, hazır zikirler, yazım önerisi, ekran kararmıyor."
 }
