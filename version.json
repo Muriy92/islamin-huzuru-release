@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.13/app-debug-v1.13.apk",
-  "notlar": "Zikirmatik yenilendi: uzun dualar sığıyor, her dokunuşta hafif titreşim, 33'te ve tur sonunda belirgin titreşim, ilerleme halkası. Bildirim ayarları artık Ayarlar sayfasında."
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.14/app-debug-v1.14.apk",
+  "notlar": "Zikir eklerken yanlış yazılan zikir doğru yazımıyla eklenir. Sayı daha net, geçişler düzgün. Onay pencereleri Türkçe."
 }
