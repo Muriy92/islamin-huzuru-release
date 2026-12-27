@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.16/app-debug-v1.16.apk",
-  "notlar": "Tesbihte üstte net 'X. tur · Y/33' yazısı ve 'Yeni tura başla' düğmesi eklendi. Boncuklar birbirine değince tık sesi (açıp kapatılabilir). Zikir sayfasına 'Geçmiş': kaç gündür ara vermeden zikir çektiğin ve haftalık özet eklendi."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.17/app-debug-v1.17.apk",
+  "notlar": "Tesbih sesi değişti: oyun sesi gibi değil, boncuğun birbirine çarpma sesine benzeyen kısa bir 'tak' sesi."
 }
