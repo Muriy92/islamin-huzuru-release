@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.12/app-debug-v1.12.apk",
-  "notlar": "Ramazan imsakiyesi (Takvim sayfası) ve iftar/sahur sayacı. Ramazan'dan 30 gün önce ana sayfada kaç gün kaldığı görünür."
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.13/app-debug-v1.13.apk",
+  "notlar": "Zikirmatik yenilendi: uzun dualar sığıyor, her dokunuşta hafif titreşim, 33'te ve tur sonunda belirgin titreşim, ilerleme halkası. Bildirim ayarları artık Ayarlar sayfasında."
 }
