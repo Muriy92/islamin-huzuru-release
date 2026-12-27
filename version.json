@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.17/app-debug-v1.17.apk",
-  "notlar": "Tesbih sesi değişti: oyun sesi gibi değil, boncuğun birbirine çarpma sesine benzeyen kısa bir 'tak' sesi."
+  "versionCode": 19,
+  "versionName": "1.18",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.18/app-debug-v1.18.apk",
+  "notlar": "Yeni: ana sayfada günlük namaz takibi. Kıldığın vakte dokun, seriyi ve son 7 günü gör."
 }
