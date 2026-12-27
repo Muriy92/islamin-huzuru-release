@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.18/app-debug-v1.18.apk",
-  "notlar": "Yeni: ana sayfada günlük namaz takibi. Kıldığın vakte dokun, seriyi ve son 7 günü gör."
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.19/app-debug-v1.19.apk",
+  "notlar": "Yeni: Kur'an sayfasında hatim takibi. Hatme başla, yerin kendiliğinden kaydedilsin, ne kadarının bittiğini gör."
 }
