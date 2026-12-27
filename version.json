@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.14/app-debug-v1.14.apk",
-  "notlar": "Zikir eklerken yanlış yazılan zikir doğru yazımıyla eklenir. Sayı daha net, geçişler düzgün. Onay pencereleri Türkçe."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.15/app-debug-v1.15.apk",
+  "notlar": "Zikirde yeni Tesbih görünümü: daire şeklinde 33 boncuk, dokundukça tesbih gibi döner. Üstten Zikirmatik / Tesbih seçilir."
 }
