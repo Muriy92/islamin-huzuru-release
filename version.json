@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.19/app-debug-v1.19.apk",
-  "notlar": "Yeni: Kur'an sayfasında hatim takibi. Hatme başla, yerin kendiliğinden kaydedilsin, ne kadarının bittiğini gör."
+  "versionCode": 21,
+  "versionName": "1.20",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.20/app-debug-v1.20.apk",
+  "notlar": "Yeni: İyilik defteri. Her gün yaptığın iyiliği bir satırla yaz, serini ve son 7 gününü gör."
 }
