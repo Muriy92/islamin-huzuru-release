@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.11/app-debug-v1.11.apk",
-  "notlar": "Kandil ve bayram günleri takvimde (Diyanet tarihleri). Kandil ve bayram günü 00:00'da sessiz bir kart gelir, internet gerekmez."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.12/app-debug-v1.12.apk",
+  "notlar": "Ramazan imsakiyesi (Takvim sayfası) ve iftar/sahur sayacı. Ramazan'dan 30 gün önce ana sayfada kaç gün kaldığı görünür."
 }
