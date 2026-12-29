@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.20",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.20/app-debug-v1.20.apk",
-  "notlar": "Yeni: İyilik defteri. Her gün yaptığın iyiliği bir satırla yaz, serini ve son 7 gününü gör."
+  "versionCode": 22,
+  "versionName": "1.21",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.21/app-debug-v1.21.apk",
+  "notlar": "Yeni: Hatim planı. 30, 60, 90 ya da 365 gün seç; bugün kaç ayet kaldığını ana sayfada gör."
 }
