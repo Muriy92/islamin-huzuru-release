@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.24",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.24/app-debug-v1.24.apk",
-  "notlar": "Yeni: Kur'an oyunları. Günde 10 soru: harfi, heceyi ve Kur'an'da en sık geçen 40 kelimeyi hafızdan dinleyerek bul. Bilemediğin yeniden sorulur; seri ve yıldız var, yarış yok."
+  "versionCode": 26,
+  "versionName": "1.25",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.25/app-debug-v1.25.apk",
+  "notlar": "Kelime oyunu: sesler düzeltildi."
 }
