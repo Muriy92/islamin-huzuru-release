@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.30",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.30/app-debug-v1.30.apk",
-  "notlar": "Kur’an oyunlarında yenilik: Kelime bahçesi ve Hece yapbozu."
+  "versionCode": 32,
+  "versionName": "1.31",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.31/app-debug-v1.31.apk",
+  "notlar": "Kur’an oyunlarında yenilik: Sesini karşılaştır, Kaybolan kelimeyle ezber, Günün kelimesi bildirimi (Ayarlar’dan açılır)."
 }
