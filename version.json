@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.31",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.31/app-debug-v1.31.apk",
-  "notlar": "Kur’an oyunlarında yenilik: Sesini karşılaştır, Kaybolan kelimeyle ezber, Günün kelimesi bildirimi (Ayarlar’dan açılır)."
+  "versionCode": 33,
+  "versionName": "1.32",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.32/app-debug-v1.32.apk",
+  "notlar": "Kur’an oyunları yaşına göre: Çocuk, Genç, Yetişkin, Büyük. Yeni soru türü ve benzer harfleri ayırma."
 }
