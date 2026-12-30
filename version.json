@@ -1,6 +1,1 @@
-{
-  "versionCode": 38,
-  "versionName": "1.37",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.37/app-debug-v1.37.apk",
-  "notlar": "Vakit muhafızı: oyunda namaz vakti girince mola ekranı çıkar; uzun oynayınca mola uyarısı (Ayarlar > Vakit muhafızı)."
-}
+{"versionCode":39,"versionName":"1.38","apkUrl":"https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.38/app-debug-v1.38.apk","notlar":"Ayarlar > Bildirimler: günün ayeti, hadisi ve zikri için ayrı aç/kapa, saat ve ses seçimi. Gece sesli çalmaz."}
