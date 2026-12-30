@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.32",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.32/app-debug-v1.32.apk",
-  "notlar": "Kur’an oyunları yaşına göre: Çocuk, Genç, Yetişkin, Büyük. Yeni soru türü ve benzer harfleri ayırma."
+  "versionCode": 34,
+  "versionName": "1.33",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.33/app-debug-v1.33.apk",
+  "notlar": "Harf ve heceleri artık gerçek hoca okuyor. Yeni soru: Dinle, hangisi? Yavaş dinle düğmesi. Renkli hareke."
 }
