@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.33",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.33/app-debug-v1.33.apk",
-  "notlar": "Harf ve heceleri artık gerçek hoca okuyor. Yeni soru: Dinle, hangisi? Yavaş dinle düğmesi. Renkli hareke."
+  "versionCode": 35,
+  "versionName": "1.34",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.34/app-debug-v1.34.apk",
+  "notlar": "Harf yolculuğu haritası, Benzer harf dedektifi ve Sen öğret oyunu geldi."
 }
