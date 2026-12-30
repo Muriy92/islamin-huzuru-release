@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.36",
-  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.36/app-debug-v1.36.apk",
-  "notlar": "Geri tuşu düzeltildi: oyun ekranlarında önce listeye döner."
+  "versionCode": 38,
+  "versionName": "1.37",
+  "apkUrl": "https://github.com/Muriy92/islamin-huzuru-release/releases/download/v1.37/app-debug-v1.37.apk",
+  "notlar": "Vakit muhafızı: oyunda namaz vakti girince mola ekranı çıkar; uzun oynayınca mola uyarısı (Ayarlar > Vakit muhafızı)."
 }
